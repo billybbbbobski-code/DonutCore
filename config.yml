@@ -1,0 +1,102 @@
+prefix: "&6&lDonut &8» &7"
+starting-balance: 1000
+
+scoreboard:
+  title: "&6&lDONUTCORE"
+  # Placeholders: {money} {kills} {deaths} {playtime} {online} {max} {player}
+  lines:
+    - "&7&m                    "
+    - "&a$ &fMoney: &a{money}"
+    - "&c⚔ &fKills: &c{kills}"
+    - "&4☠ &fDeaths: &4{deaths}"
+    - "&e⌚ &fPlaytime: &e{playtime}"
+    - "&b● &fOnline: &b{online}"
+    - ""
+    - "&7play.yourserver.net"
+
+ah:
+  duration-hours: 48
+  tax-percent: 5
+  max-listings: 20
+  max-price: 1000000000000
+
+orders:
+  max-orders: 10
+  max-amount: 2304
+
+auction:
+  default-seconds: 60
+  max-seconds: 600
+  min-increment-percent: 5
+  tax-percent: 5
+  max-queue: 5
+
+tpa:
+  timeout-seconds: 60
+  warmup-seconds: 3
+
+shop:
+  sell-ratio: 0.5     # /sell pays buy price * this
+  categories:
+    blocks:
+      name: "&aBlocks"
+      icon: GRASS_BLOCK
+      items:
+        COBBLESTONE: 4
+        STONE: 6
+        DIRT: 2
+        SAND: 4
+        GRAVEL: 4
+        OAK_LOG: 10
+        OAK_PLANKS: 3
+        GLASS: 8
+        BRICKS: 20
+        OBSIDIAN: 120
+    ores:
+      name: "&bOres & Gear"
+      icon: DIAMOND
+      items:
+        COAL: 15
+        IRON_INGOT: 40
+        GOLD_INGOT: 60
+        DIAMOND: 300
+        EMERALD: 250
+        NETHERITE_INGOT: 5000
+        ENDER_PEARL: 100
+        GOLDEN_APPLE: 400
+        TOTEM_OF_UNDYING: 5000
+        TNT: 150
+    food:
+      name: "&6Food"
+      icon: COOKED_BEEF
+      items:
+        BREAD: 8
+        COOKED_BEEF: 12
+        COOKED_PORKCHOP: 12
+        GOLDEN_CARROT: 30
+        BAKED_POTATO: 6
+        PUMPKIN_PIE: 15
+    redstone:
+      name: "&cRedstone"
+      icon: REDSTONE
+      items:
+        REDSTONE: 10
+        REPEATER: 30
+        COMPARATOR: 50
+        PISTON: 40
+        STICKY_PISTON: 60
+        OBSERVER: 40
+        HOPPER: 80
+        DISPENSER: 50
+    farming:
+      name: "&2Farming"
+      icon: WHEAT
+      items:
+        WHEAT_SEEDS: 2
+        CARROT: 4
+        POTATO: 4
+        SUGAR_CANE: 5
+        PUMPKIN: 8
+        MELON_SLICE: 3
+        BONE_MEAL: 6
+        BONE: 6
